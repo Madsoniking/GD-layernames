@@ -1,0 +1,83 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "madsoniking.layer-names",
+	"name": "Layer Names",
+	"developer": "Madsoniking",
+	"description": "Give names to editor layers, see the name under the layer number and jump between named layers.",
+	"settings": {
+		"show-label": {
+			"type": "bool",
+			"default": true,
+			"name": "Show layer name field",
+			"description": "Shows the name field and the + button in the editor."
+		},
+		"field-width-v2": {
+			"type": "int",
+			"default": 60,
+			"min": 30,
+			"max": 300,
+			"name": "Field width",
+			"description": "Width of the name field."
+		},
+		"field-opacity": {
+			"type": "int",
+			"default": 115,
+			"min": 0,
+			"max": 255,
+			"name": "Field opacity",
+			"description": "Opacity of the dark background of the field (0-255)."
+		},
+		"field-offset-x": {
+			"type": "int",
+			"default": 0,
+			"min": -300,
+			"max": 300,
+			"name": "Field offset X",
+			"description": "Moves the field horizontally, relative to the layer number."
+		},
+		"field-offset-y-v2": {
+			"type": "int",
+			"default": -21,
+			"min": -300,
+			"max": 300,
+			"name": "Field offset Y",
+			"description": "Moves the field vertically, relative to the layer number."
+		},
+		"plus-scale": {
+			"type": "int",
+			"default": 25,
+			"min": 10,
+			"max": 100,
+			"name": "Plus button size (%)",
+			"description": "Size of the + button."
+		},
+		"plus-offset-x": {
+			"type": "int",
+			"default": -10,
+			"min": -300,
+			"max": 300,
+			"name": "Plus button offset X",
+			"description": "Position of the + button relative to the left edge of the field."
+		},
+		"plus-offset-y": {
+			"type": "int",
+			"default": 0,
+			"min": -300,
+			"max": 300,
+			"name": "Plus button offset Y",
+			"description": "Position of the + button relative to the field's height."
+		}
+	},
+	"tags": [
+		"editor",
+		"utility",
+		"enhancement"
+	]
+}
